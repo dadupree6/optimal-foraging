@@ -1,0 +1,9 @@
+experiment,birds,source_table,page,environment,patch_density,larvae_per_patch,mean_gut_seconds,doi
+2,4,VII,961,poor,all,,11.38,10.1016/0003-3472(74)90018-9
+2,4,VII,961,rich,all,,7.56,10.1016/0003-3472(74)90018-9
+2,4,VIII,961,poor,low,1,12.21,10.1016/0003-3472(74)90018-9
+2,4,VIII,961,poor,medium,3,10.64,10.1016/0003-3472(74)90018-9
+2,4,VIII,961,poor,high,6,11.94,10.1016/0003-3472(74)90018-9
+2,4,VIII,961,rich,low,3,8.60,10.1016/0003-3472(74)90018-9
+2,4,VIII,961,rich,medium,6,7.68,10.1016/0003-3472(74)90018-9
+2,4,VIII,961,rich,high,12,7.23,10.1016/0003-3472(74)90018-9
