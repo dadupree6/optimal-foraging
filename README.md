@@ -1,6 +1,6 @@
 # From Pants to Mealworms to Malware
 
-*Data and code for a Substack essay on optimal foraging and AI threat detection.*
+*Thanks for reading! Here is a bunch of the data and files.*
 
 When is another clue worth the time it takes to find it? In a simulated queue where 10% of alternative leads were positive, an adaptive stopping rule collected **3.9% more evidence but detected 8.3% fewer positive leads** than a common rule using the same review budget.
 
